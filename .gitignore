@@ -1,0 +1,9 @@
+**/node_modules
+**/prisma/client/*
+**/prisma/migrations
+
+**/.env*
+!**/.env.example
+**/out/
+commitmsg.txt
+gource*
